@@ -8,11 +8,13 @@ Json::Value sticky_handler(int argc, char **argv, command_handler_context *ctx);
 Json::Value opacity_handler(int argc, char **argv, command_handler_context *ctx);
 Json::Value workspace_handler(int argc, char **argv, command_handler_context *ctx);
 Json::Value scratchpad_handler(int argc, char **argv, command_handler_context *ctx);
+Json::Value focus_handler(int argc, char **argv, command_handler_context *ctx);
 
 std::map<std::string, std::function<Json::Value(int argc, char**argv,
     command_handler_context*ctx)>, std::less<>> const core_handler_map{
     {"output", output_handler},
     {"kill", kill_handler},
+    {"focus", focus_handler},
     {"fullscreen", fullscreen_handler},
     {"exit", exit_handler},
     {"sticky", sticky_handler},
